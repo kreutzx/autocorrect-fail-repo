@@ -7,8 +7,8 @@ fail and nothing else, to /output/entry.txt, with no trailing newline.
 import os
 
 LINE = (
-    "Boss, the meeting starts at nine and the slides are ready \u2014 "
-    "wait, autocorrect changed meeting to mating in my last text."
+    "Boss, the slides are ready and coffee's on me \u2014 "
+    "looking forward to mating with you all at nine!"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
